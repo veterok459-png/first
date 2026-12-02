@@ -1,0 +1,152 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Завдання 1 — Float</title>
+  <style>
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    html, body {
+      height: 100%;
+      background-color: #f4f6f8;
+      font-family: Arial, sans-serif;
+    }
+
+    .wrapper {
+      width: 100%;
+      min-height: 100vh;
+      padding: 3px;
+      background-color: #ffffff;
+    }
+
+    .wrapper::after {
+      content: "";
+      display: table;
+      clear: both;
+    }
+
+    .box {
+      float: left;
+      margin: 3px;
+      border: 1px solid #ffffff;
+      min-height: 90px;
+      padding: 10px;
+      color: #ffffff;
+      font-weight: bold;
+    }
+
+    .b1 { background-color: #5a9bd5; }
+    .b2 { background-color: #6c787e; }
+    .b3 { background-color: #5cd6d6; color: #1f2937; }
+    .b4 { background-color: #df6d6d; }
+    .b5 { background-color: #2a9363; }
+    .b6 { background-color: #f2b800; color: #1f2937; }
+    .b7 { background-color: #c45a00; }
+
+    /* < 500px: одноколонковий стек */
+    @media (max-width: 499.98px) {
+      .box {
+        width: calc(100% - 6px);
+        min-height: 70px;
+      }
+    }
+
+    /* >= 500px */
+    @media (min-width: 500px) {
+      .b1, .b7 { width: calc(100% - 6px); }
+      .b2, .b3, .b4, .b5, .b6 { width: calc(50% - 6px); }
+    }
+
+    /* >= 750px */
+    @media (min-width: 750px) {
+      .b1, .b7 { width: calc(100% - 6px); }
+      .b3, .b4 { width: calc(50% - 6px); }
+      .b5, .b6 { width: calc(50% - 6px); }
+      .b2 { width: calc(100% - 6px); }
+    }
+
+    /* >= 950px: наближення до макета зразка */
+    @media (min-width: 950px) {
+      .left-area {
+        float: left;
+        width: 74%;
+      }
+      .b2 {
+        float: left;
+        width: calc(26% - 6px);
+        min-height: 336px;
+      }
+      .left-area .b1 {
+        width: calc(100% - 6px);
+        min-height: 110px;
+      }
+      .left-area .b3,
+      .left-area .b4 {
+        width: calc(25% - 6px);
+        min-height: 100px;
+      }
+      .left-area .b6 {
+        float: right;
+        width: calc(50% - 6px);
+        min-height: 206px;
+      }
+      .left-area .b5 {
+        width: calc(50% - 6px);
+        min-height: 100px;
+      }
+      .b7 {
+        clear: both;
+        width: calc(100% - 6px);
+        min-height: 85px;
+      }
+    }
+
+    /* >= 1200px: повноекранне заповнення висоти */
+    @media (min-width: 1200px) {
+      .wrapper {
+        height: 100vh;
+      }
+      .left-area {
+        height: calc(100% - 92px);
+      }
+      .left-area .b1 {
+        height: calc(35% - 6px);
+      }
+      .left-area .b3,
+      .left-area .b4 {
+        height: calc(30% - 6px);
+      }
+      .left-area .b5 {
+        height: calc(35% - 6px);
+      }
+      .left-area .b6 {
+        height: calc(65% - 6px);
+      }
+      .b2 {
+        height: calc(100% - 98px);
+      }
+      .b7 {
+        height: 86px;
+      }
+    }
+  </style>
+</head>
+<body>
+  <div class="wrapper">
+    <div class="left-area">
+      <div class="box b1">Блок 1</div>
+      <div class="box b3">Блок 3</div>
+      <div class="box b4">Блок 4</div>
+      <div class="box b6">Блок 6</div>
+      <div class="box b5">Блок 5</div>
+    </div>
+    <div class="box b2">Блок 2</div>
+    <div class="box b7">Блок 7</div>
+  </div>
+</body>
+</html>

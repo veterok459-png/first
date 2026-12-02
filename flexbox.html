@@ -1,0 +1,138 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Завдання 1 — Flexbox</title>
+  <style>
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    html, body {
+      height: 100%;
+      background-color: #f4f6f8;
+      font-family: Arial, sans-serif;
+    }
+
+    .wrapper {
+      display: flex;
+      flex-direction: column;
+      min-height: 100vh;
+      padding: 3px;
+      gap: 3px;
+      background-color: #ffffff;
+    }
+
+    .top-section,
+    .main-left,
+    .mid-row {
+      display: flex;
+      flex-direction: column;
+      gap: 3px;
+      flex: 1;
+    }
+
+    .box {
+      border: 1px solid #ffffff;
+      padding: 10px;
+      min-height: 75px;
+      color: #ffffff;
+      font-weight: bold;
+      flex: 1;
+    }
+
+    .b1 { background-color: #5a9bd5; }
+    .b2 { background-color: #6c787e; }
+    .b3 { background-color: #5cd6d6; color: #1f2937; }
+    .b4 { background-color: #df6d6d; }
+    .b5 { background-color: #2a9363; }
+    .b6 { background-color: #f2b800; color: #1f2937; }
+    .b7 { background-color: #c45a00; min-height: 70px; }
+
+    /* >= 500px */
+    @media (min-width: 500px) {
+      .mid-row {
+        flex-direction: row;
+        flex-wrap: wrap;
+      }
+      .mid-row .box {
+        flex: 1 1 calc(50% - 3px);
+      }
+    }
+
+    /* >= 750px */
+    @media (min-width: 750px) {
+      .mid-row {
+        flex-wrap: nowrap;
+      }
+    }
+
+    /* >= 950px: структура за зразком */
+    @media (min-width: 950px) {
+      .top-section {
+        flex-direction: row;
+      }
+      .main-left {
+        flex: 3;
+      }
+      .b2 {
+        flex: 1;
+      }
+      .content-split {
+        display: flex;
+        gap: 3px;
+        flex: 2;
+      }
+      .left-stack {
+        display: flex;
+        flex-direction: column;
+        gap: 3px;
+        flex: 1;
+      }
+      .mid-row {
+        flex-direction: row;
+      }
+      .b6 {
+        flex: 1;
+      }
+      .b1 {
+        flex: 1;
+      }
+    }
+
+    /* >= 1200px */
+    @media (min-width: 1200px) {
+      .wrapper {
+        height: 100vh;
+      }
+      .b7 {
+        flex: 0 0 80px;
+      }
+    }
+  </style>
+</head>
+<body>
+  <div class="wrapper">
+    <div class="top-section">
+      <div class="main-left">
+        <div class="box b1">Блок 1</div>
+        <div class="content-split">
+          <div class="left-stack">
+            <div class="mid-row">
+              <div class="box b3">Блок 3</div>
+              <div class="box b4">Блок 4</div>
+            </div>
+            <div class="box b5">Блок 5</div>
+          </div>
+          <div class="box b6">Блок 6</div>
+        </div>
+      </div>
+      <div class="box b2">Блок 2</div>
+    </div>
+    <div class="box b7">Блок 7</div>
+  </div>
+</body>
+</html>

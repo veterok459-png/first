@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Завдання 1 — Grid Layout</title>
+  <style>
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    html, body {
+      height: 100%;
+      background-color: #f4f6f8;
+      font-family: Arial, sans-serif;
+    }
+
+    .wrapper {
+      display: grid;
+      min-height: 100vh;
+      padding: 3px;
+      gap: 3px;
+      background-color: #ffffff;
+      /* < 500px */
+      grid-template-columns: 1fr;
+      grid-auto-rows: minmax(75px, auto);
+      grid-template-areas:
+        "b1"
+        "b3"
+        "b4"
+        "b5"
+        "b6"
+        "b2"
+        "b7";
+    }
+
+    .box {
+      border: 1px solid #ffffff;
+      padding: 10px;
+      color: #ffffff;
+      font-weight: bold;
+    }
+
+    .b1 { grid-area: b1; background-color: #5a9bd5; }
+    .b2 { grid-area: b2; background-color: #6c787e; }
+    .b3 { grid-area: b3; background-color: #5cd6d6; color: #1f2937; }
+    .b4 { grid-area: b4; background-color: #df6d6d; }
+    .b5 { grid-area: b5; background-color: #2a9363; }
+    .b6 { grid-area: b6; background-color: #f2b800; color: #1f2937; }
+    .b7 { grid-area: b7; background-color: #c45a00; }
+
+    /* >= 500px */
+    @media (min-width: 500px) {
+      .wrapper {
+        grid-template-columns: repeat(2, 1fr);
+        grid-template-areas:
+          "b1 b1"
+          "b3 b4"
+          "b5 b6"
+          "b2 b2"
+          "b7 b7";
+      }
+    }
+
+    /* >= 750px */
+    @media (min-width: 750px) {
+      .wrapper {
+        grid-template-columns: repeat(4, 1fr);
+        grid-template-areas:
+          "b1 b1 b1 b1"
+          "b3 b3 b4 b4"
+          "b5 b5 b6 b6"
+          "b2 b2 b2 b2"
+          "b7 b7 b7 b7";
+      }
+    }
+
+    /* >= 950px: точний макет за зразком */
+    @media (min-width: 950px) {
+      .wrapper {
+        grid-template-columns: repeat(4, 1fr);
+        grid-template-rows: 1.2fr 1fr 1.2fr 0.7fr;
+        grid-template-areas:
+          "b1 b1 b1 b2"
+          "b3 b4 b6 b2"
+          "b5 b5 b6 b2"
+          "b7 b7 b7 b7";
+      }
+    }
+
+    /* >= 1200px */
+    @media (min-width: 1200px) {
+      .wrapper {
+        height: 100vh;
+        grid-template-columns: repeat(4, 1fr);
+        grid-template-rows: 1.3fr 1fr 1.3fr 85px;
+      }
+    }
+  </style>
+</head>
+<body>
+  <div class="wrapper">
+    <div class="box b1">Блок 1</div>
+    <div class="box b2">Блок 2</div>
+    <div class="box b3">Блок 3</div>
+    <div class="box b4">Блок 4</div>
+    <div class="box b5">Блок 5</div>
+    <div class="box b6">Блок 6</div>
+    <div class="box b7">Блок 7</div>
+  </div>
+</body>
+</html>
