@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 430">
+<rect width="900" height="215" fill="#6bb7e8"/><rect y="215" width="900" height="215" fill="#f4d34e"/>
+<circle cx="730" cy="90" r="48" fill="#fff0a6"/>
+<path d="M0 300 Q160 210 300 300 T600 285 T900 300 V430 H0Z" fill="#6b9b62"/>
+<path d="M0 340 Q180 270 350 345 T700 330 T900 345 V430 H0Z" fill="#427b52"/>
+<path d="M110 285 L220 165 L330 285Z" fill="#fff" opacity=".85"/>
+<path d="M170 285 L260 190 L350 285Z" fill="#e9f2f4" opacity=".9"/>
+<rect x="390" y="235" width="95" height="85" rx="4" fill="#d9a66d"/><path d="M375 238 L438 185 L500 238Z" fill="#a64f3d"/>
+<rect x="425" y="270" width="24" height="50" fill="#6a4936"/>
+<text x="450" y="390" font-family="Georgia,serif" font-size="32" text-anchor="middle" fill="#fff">Україна</text>
+</svg>

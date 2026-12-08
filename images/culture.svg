@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 430">
+<rect width="900" height="430" fill="#f5ead7"/>
+<rect x="110" y="65" width="300" height="300" rx="18" fill="#fff" stroke="#d7c6a8" stroke-width="8"/>
+<path d="M150 105 H370 V325 H150Z" fill="#f4f0e8"/>
+<path d="M150 105 L260 215 L370 105 M150 325 L260 215 L370 325" fill="none" stroke="#b63838" stroke-width="18"/>
+<path d="M260 105 V325 M150 215 H370" stroke="#2875a6" stroke-width="14"/>
+<path d="M560 95 L720 95 L750 320 Q640 370 530 320Z" fill="#fff" stroke="#b63838" stroke-width="8"/>
+<path d="M560 145 Q640 190 720 145 M545 215 Q640 260 735 215 M535 285 Q640 330 745 285" fill="none" stroke="#2875a6" stroke-width="13"/>
+<path d="M570 95 Q640 30 710 95" fill="none" stroke="#b63838" stroke-width="10"/>
+<g fill="#d4a23b"><circle cx="260" cy="215" r="18"/><circle cx="640" cy="215" r="16"/></g>
+<text x="450" y="405" font-family="Georgia,serif" font-size="27" text-anchor="middle" fill="#654b38">Українські традиції та орнаменти</text>
+</svg>
