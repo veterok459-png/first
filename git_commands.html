@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Довідник команд Git</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="brand">Мій особистий блог<small>Практика роботи з Git</small></div>
+    <nav class="site-nav" aria-label="Головна навігація">
+      <a href="index.html">Головна</a>
+      <a href="register.html">Реєстрація</a>
+      <a href="git_commands.html" aria-current="page">Команди Git</a>
+    </nav>
+  </header>
+
+  <main>
+    <h1 class="page-title">Основні команди Git</h1>
+    <p class="page-description">Короткий довідник команд для створення репозиторію, роботи з гілками, внесення змін і синхронізації з віддаленим сервером.</p>
+
+    <div class="command-groups">
+      <section class="command-group">
+        <h2>Create a Repository</h2>
+        <p>Створити новий локальний репозиторій.</p>
+        <pre><code>git init
+git init [project name]</code></pre>
+        <p>Завантажити наявний репозиторій.</p>
+        <pre><code>git clone [url]</code></pre>
+        <h2>Observe your Repository</h2>
+        <p>Показати стан файлів.</p>
+        <pre><code>git status</code></pre>
+        <p>Показати зміни у файлах.</p>
+        <pre><code>git diff
+git diff --cached
+git diff HEAD
+git diff commit1 commit2</code></pre>
+        <p>Переглянути авторів і зміни файлу.</p>
+        <pre><code>git blame [file]
+git show [commit]:[file]
+git log
+git log -p [file/directory]</code></pre>
+      </section>
+
+      <section class="command-group">
+        <h2>Working with Branches</h2>
+        <p>Переглянути список гілок.</p>
+        <pre><code>git branch
+git branch -av</code></pre>
+        <p>Перейти до іншої гілки.</p>
+        <pre><code>git checkout my_branch</code></pre>
+        <p>Створити нову гілку та перейти до неї.</p>
+        <pre><code>git checkout -b new_branch</code></pre>
+        <p>Видалити гілку.</p>
+        <pre><code>git branch -d my_branch</code></pre>
+        <p>Об'єднати гілки та позначити поточний коміт.</p>
+        <pre><code>git merge branch_a
+git tag my_tag</code></pre>
+      </section>
+
+      <section class="command-group">
+        <h2>Make a change</h2>
+        <p>Додати файл до індексу.</p>
+        <pre><code>git add [file]</code></pre>
+        <p>Додати всі змінені файли.</p>
+        <pre><code>git add .</code></pre>
+        <p>Створити коміт.</p>
+        <pre><code>git commit -m "commit message"</code></pre>
+        <p>Прибрати файл з індексу, зберігши зміни.</p>
+        <pre><code>git reset [file]</code></pre>
+        <p>Скасувати останній коміт.</p>
+        <pre><code>git reset --hard</code></pre>
+      </section>
+
+      <section class="command-group">
+        <h2>Synchronize</h2>
+        <p>Отримати зміни з віддаленого репозиторію.</p>
+        <pre><code>git fetch</code></pre>
+        <p>Отримати зміни та об'єднати їх із поточною гілкою.</p>
+        <pre><code>git pull
+git pull --rebase</code></pre>
+        <p>Надіслати локальні коміти на сервер.</p>
+        <pre><code>git push</code></pre>
+        <h2>Finally!</h2>
+        <p>Переглянути довідку з команди.</p>
+        <pre><code>git [command] --help</code></pre>
+        <p>Офіційне навчання:</p>
+        <p><a href="https://training.github.com/" target="_blank" rel="noopener noreferrer">training.github.com</a></p>
+      </section>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <p>© Всі права захищені.</p>
+    <p>Розробник: [Ваше прізвище та ім'я], група [номер групи]</p>
+  </footer>
+</body>
+</html>

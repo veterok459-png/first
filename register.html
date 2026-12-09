@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Реєстрація користувача</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="brand">Мій особистий блог<small>Сторінка реєстрації</small></div>
+    <nav class="site-nav" aria-label="Головна навігація">
+      <a href="index.html">Головна</a>
+      <a href="register.html" aria-current="page">Реєстрація</a>
+      <a href="git_commands.html">Команди Git</a>
+    </nav>
+  </header>
+
+  <main>
+    <section class="registration-card" aria-labelledby="registration-title">
+      <h1 class="card-heading" id="registration-title">Реєстрація користувача</h1>
+      <form class="registration-form" action="#" method="post">
+        <div class="form-field">
+          <label for="surname">Прізвище</label>
+          <input type="text" id="surname" name="surname" autocomplete="family-name" required>
+        </div>
+        <div class="form-field">
+          <label for="first-name">Ім'я</label>
+          <input type="text" id="first-name" name="first_name" autocomplete="given-name" required>
+        </div>
+        <div class="form-field">
+          <label for="login">Логін</label>
+          <input type="text" id="login" name="login" autocomplete="username" required>
+        </div>
+        <div class="form-field">
+          <label for="group">Навчальна група</label>
+          <select id="group" name="group" required>
+            <option value="">Оберіть групу</option>
+            <option value="281">281</option>
+            <option value="282">282</option>
+            <option value="283">283</option>
+          </select>
+        </div>
+        <div class="form-field">
+          <label for="password">Пароль</label>
+          <input type="password" id="password" name="password" autocomplete="new-password" required>
+        </div>
+        <div class="form-field">
+          <label for="password-confirm">Підтвердження паролю</label>
+          <input type="password" id="password-confirm" name="password_confirm" autocomplete="new-password" required>
+        </div>
+        <div class="form-actions">
+          <button class="button" type="submit">Зареєструватись</button>
+        </div>
+      </form>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <p>© Всі права захищені.</p>
+    <p>Розробник: [Ваше прізвище та ім'я], група [номер групи]</p>
+  </footer>
+</body>
+</html>
